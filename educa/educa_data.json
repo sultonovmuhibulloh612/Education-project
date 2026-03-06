@@ -1,0 +1,1539 @@
+[
+{
+  "model": "courses.subject",
+  "pk": 1,
+  "fields": {
+    "title": "Mathematics",
+    "slug": "mathematics"
+  }
+},
+{
+  "model": "courses.subject",
+  "pk": 2,
+  "fields": {
+    "title": "Music",
+    "slug": "music"
+  }
+},
+{
+  "model": "courses.subject",
+  "pk": 3,
+  "fields": {
+    "title": "Physics",
+    "slug": "physics"
+  }
+},
+{
+  "model": "courses.subject",
+  "pk": 4,
+  "fields": {
+    "title": "Programming",
+    "slug": "programming"
+  }
+},
+{
+  "model": "courses.course",
+  "pk": 4,
+  "fields": {
+    "owner": 1,
+    "subject": 4,
+    "title": "Django",
+    "slug": "django",
+    "overview": "django course",
+    "created": "2026-02-08T15:31:44.232Z",
+    "students": [
+      1,
+      2,
+      3
+    ]
+  }
+},
+{
+  "model": "courses.course",
+  "pk": 5,
+  "fields": {
+    "owner": 1,
+    "subject": 1,
+    "title": "Линейная алгебра",
+    "slug": "linejnaya-algebra",
+    "overview": "вектор  длина определитель ранг и тд",
+    "created": "2026-02-09T22:05:39.678Z",
+    "students": [
+      1,
+      2,
+      3
+    ]
+  }
+},
+{
+  "model": "courses.module",
+  "pk": 5,
+  "fields": {
+    "course": 4,
+    "title": "MTV",
+    "description": "model template view",
+    "order": 0
+  }
+},
+{
+  "model": "courses.module",
+  "pk": 6,
+  "fields": {
+    "course": 5,
+    "title": "определитель матрицы",
+    "description": "скалярное произведение,\r\nвекторное произведение",
+    "order": 1
+  }
+},
+{
+  "model": "courses.module",
+  "pk": 7,
+  "fields": {
+    "course": 5,
+    "title": "матрица",
+    "description": "В этом модуле вы узнаете что такое матрица и что означает его определитель",
+    "order": 0
+  }
+},
+{
+  "model": "courses.module",
+  "pk": 8,
+  "fields": {
+    "course": 4,
+    "title": "представление",
+    "description": "СBV- Class based views",
+    "order": 1
+  }
+},
+{
+  "model": "courses.content",
+  "pk": 9,
+  "fields": {
+    "module": 5,
+    "content_type": 10,
+    "object_id": 3,
+    "order": 0
+  }
+},
+{
+  "model": "courses.content",
+  "pk": 10,
+  "fields": {
+    "module": 5,
+    "content_type": 14,
+    "object_id": 6,
+    "order": 1
+  }
+},
+{
+  "model": "courses.content",
+  "pk": 11,
+  "fields": {
+    "module": 6,
+    "content_type": 10,
+    "object_id": 4,
+    "order": 0
+  }
+},
+{
+  "model": "courses.content",
+  "pk": 12,
+  "fields": {
+    "module": 7,
+    "content_type": 13,
+    "object_id": 1,
+    "order": 0
+  }
+},
+{
+  "model": "courses.content",
+  "pk": 13,
+  "fields": {
+    "module": 7,
+    "content_type": 11,
+    "object_id": 2,
+    "order": 1
+  }
+},
+{
+  "model": "courses.content",
+  "pk": 14,
+  "fields": {
+    "module": 7,
+    "content_type": 14,
+    "object_id": 7,
+    "order": 2
+  }
+},
+{
+  "model": "courses.content",
+  "pk": 15,
+  "fields": {
+    "module": 7,
+    "content_type": 10,
+    "object_id": 5,
+    "order": 3
+  }
+},
+{
+  "model": "courses.content",
+  "pk": 16,
+  "fields": {
+    "module": 6,
+    "content_type": 13,
+    "object_id": 2,
+    "order": 1
+  }
+},
+{
+  "model": "courses.content",
+  "pk": 17,
+  "fields": {
+    "module": 6,
+    "content_type": 11,
+    "object_id": 3,
+    "order": 2
+  }
+},
+{
+  "model": "courses.content",
+  "pk": 18,
+  "fields": {
+    "module": 6,
+    "content_type": 14,
+    "object_id": 8,
+    "order": 3
+  }
+},
+{
+  "model": "courses.content",
+  "pk": 19,
+  "fields": {
+    "module": 5,
+    "content_type": 11,
+    "object_id": 4,
+    "order": 2
+  }
+},
+{
+  "model": "courses.content",
+  "pk": 20,
+  "fields": {
+    "module": 5,
+    "content_type": 13,
+    "object_id": 3,
+    "order": 3
+  }
+},
+{
+  "model": "courses.content",
+  "pk": 21,
+  "fields": {
+    "module": 8,
+    "content_type": 13,
+    "object_id": 4,
+    "order": 0
+  }
+},
+{
+  "model": "courses.content",
+  "pk": 22,
+  "fields": {
+    "module": 8,
+    "content_type": 11,
+    "object_id": 5,
+    "order": 1
+  }
+},
+{
+  "model": "courses.content",
+  "pk": 24,
+  "fields": {
+    "module": 8,
+    "content_type": 14,
+    "object_id": 10,
+    "order": 2
+  }
+},
+{
+  "model": "courses.content",
+  "pk": 25,
+  "fields": {
+    "module": 8,
+    "content_type": 10,
+    "object_id": 6,
+    "order": 3
+  }
+},
+{
+  "model": "courses.text",
+  "pk": 1,
+  "fields": {
+    "owner": 1,
+    "title": "Ранг",
+    "created": "2026-02-09T22:20:58.641Z",
+    "updated": "2026-03-03T14:17:37.947Z",
+    "content": "Что такое ранг матрицы?\r\nРанг матрицы — это одно из фундаментальных понятий в линейной алгебре.\r\nОн показывает максимальное количество линейно независимых строк (или столбцов) в матрице.\r\n\r\nНеформальное объяснение:\r\nПредставьте, что у вас есть несколько уравнений (строк матрицы).\r\nРанг говорит нам, сколько по-настоящему разных (независимых) уравнений среди них.\r\nЕсли одна строка может быть получена как комбинация других, она не увеличивает ранг.\r\n\r\nФормальное определение\r\nЕсть несколько эквивалентных определений:\r\n\r\nМаксимальное число линейно независимых строк (строчный ранг).\r\n\r\nМаксимальное число линейно независимых столбцов (столбцовый ранг) — важно: строчный ранг всегда равен столбцовому.\r\n\r\nРазмерность линейной оболочки строк (или столбцов) матрицы.\r\n\r\nПорядок наибольшего ненулевого минора (квадратной подматрицы с ненулевым определителем)."
+  }
+},
+{
+  "model": "courses.text",
+  "pk": 2,
+  "fields": {
+    "owner": 1,
+    "title": "определитель матрицы",
+    "created": "2026-03-04T04:57:31.317Z",
+    "updated": "2026-03-04T04:57:31.317Z",
+    "content": "Определитель квадратной матрицы — это число, которое ставится в соответствие данной матрице и вычисляется по заданному правилу из её элементов. Если A = (aij) — квадратная матрица порядка n, то её определитель называется определителем n-го порядка."
+  }
+},
+{
+  "model": "courses.text",
+  "pk": 3,
+  "fields": {
+    "owner": 1,
+    "title": "MTV model",
+    "created": "2026-03-04T05:04:07.510Z",
+    "updated": "2026-03-04T05:04:07.510Z",
+    "content": "MTV (Model-Template-View) — архитектурный паттерн, который используется в веб-фреймворке Django для организации кода. \r\ncompilenrun.com\r\nПаттерн MTV включает три компонента:\r\nModel. Определяет структуру данных и обрабатывает взаимодействие с базой данных. Позволяет хранить и извлекать данные без ручного написания запросов SQL.\r\nTemplate. Отвечает за рендеринг HTML и представление данных пользователю. Для отображения динамического контента используется HTML в сочетании с языком шаблонов Django (DTL).\r\nView. Действует как уровень бизнес-логики. Соединяет Model и Template, обрабатывает запросы пользователей, взаимодействует с Model и возвращает ответ (часто HTML, сгенерированный из Template)."
+  }
+},
+{
+  "model": "courses.text",
+  "pk": 4,
+  "fields": {
+    "owner": 1,
+    "title": "Views(представление)",
+    "created": "2026-03-04T05:04:56.952Z",
+    "updated": "2026-03-04T05:04:56.952Z",
+    "content": "Представление (Views) — это виртуальная таблица, содержимое которой определяется запросом. В отличие от обычных таблиц реляционных баз данных, представление не является самостоятельной частью набора данных, хранящегося в базе. \r\nlearn.microsoft.com\r\njosipmisko.vercel.app\r\nru.wikipedia.org*\r\nНекоторые особенности представлений:\r\nСостоят из ряда именованных столбцов и строк данных. Строки и столбцы извлекаются из таблиц, указанных в определяющем представление запросе и динамически создаваемых при обращениях к представлению.\r\nВыполняют функцию фильтра базовых таблиц, на которые они ссылаются.\r\nИспользуются для направления, упрощения и настройки восприятия каждым пользователем информации базы данных.\r\nМогут использоваться в качестве механизмов безопасности, позволяя пользователям получать доступ к данным через представление, не предоставляя разрешения на прямой доступ к базовым таблицам запроса."
+  }
+},
+{
+  "model": "courses.file",
+  "pk": 1,
+  "fields": {
+    "owner": 1,
+    "title": "book",
+    "created": "2026-02-07T16:10:11.224Z",
+    "updated": "2026-02-07T16:10:11.224Z",
+    "file": "files/codelibs.ru_django-4-v-primerakh.pdf"
+  }
+},
+{
+  "model": "courses.file",
+  "pk": 3,
+  "fields": {
+    "owner": 1,
+    "title": "book django",
+    "created": "2026-02-08T15:32:34.372Z",
+    "updated": "2026-02-08T15:32:34.372Z",
+    "file": "files/codelibs_auA6bgA.ru_django-4-v-primerakh.pdf"
+  }
+},
+{
+  "model": "courses.file",
+  "pk": 4,
+  "fields": {
+    "owner": 1,
+    "title": "книга  не для тупых",
+    "created": "2026-02-09T22:10:13.367Z",
+    "updated": "2026-02-09T22:10:13.367Z",
+    "file": "files/Глубокое_обучение_--_Гудфеллоу_Я._Бенджио_И._Курвилль_А._--__WeLib.org_.pdf"
+  }
+},
+{
+  "model": "courses.file",
+  "pk": 5,
+  "fields": {
+    "owner": 1,
+    "title": "book",
+    "created": "2026-03-04T04:55:26.939Z",
+    "updated": "2026-03-04T04:55:26.939Z",
+    "file": "files/codelibs.ru_django-4-v-primerakh_2.pdf"
+  }
+},
+{
+  "model": "courses.file",
+  "pk": 6,
+  "fields": {
+    "owner": 1,
+    "title": "Книгаааааа",
+    "created": "2026-03-04T05:07:50.302Z",
+    "updated": "2026-03-04T05:07:50.302Z",
+    "file": "files/berri_p._-_izuchaem_programmirovanie_na_python-_2017.pdf"
+  }
+},
+{
+  "model": "courses.image",
+  "pk": 2,
+  "fields": {
+    "owner": 1,
+    "title": "ранг матрицы",
+    "created": "2026-03-04T04:52:31.964Z",
+    "updated": "2026-03-04T04:52:31.964Z",
+    "file": "images/i_3.webp"
+  }
+},
+{
+  "model": "courses.image",
+  "pk": 3,
+  "fields": {
+    "owner": 1,
+    "title": "The determinant",
+    "created": "2026-03-04T04:59:47.562Z",
+    "updated": "2026-03-04T04:59:47.562Z",
+    "file": "images/i_4.webp"
+  }
+},
+{
+  "model": "courses.image",
+  "pk": 4,
+  "fields": {
+    "owner": 1,
+    "title": "MTV model",
+    "created": "2026-03-04T05:02:58.869Z",
+    "updated": "2026-03-04T05:02:58.869Z",
+    "file": "images/maxresdefault.jpg"
+  }
+},
+{
+  "model": "courses.image",
+  "pk": 5,
+  "fields": {
+    "owner": 1,
+    "title": "представление",
+    "created": "2026-03-04T05:06:23.673Z",
+    "updated": "2026-03-04T05:06:23.673Z",
+    "file": "images/Creating-Views-in-Django-in-Just-5-Simple-Steps-normal-image.webp"
+  }
+},
+{
+  "model": "courses.video",
+  "pk": 1,
+  "fields": {
+    "owner": 1,
+    "title": "кафеин",
+    "created": "2026-02-07T17:50:10.348Z",
+    "updated": "2026-02-08T15:27:15.020Z",
+    "url": "https://www.youtube.com/watch?v=BugtObvHHbw"
+  }
+},
+{
+  "model": "courses.video",
+  "pk": 2,
+  "fields": {
+    "owner": 1,
+    "title": "coffe",
+    "created": "2026-02-08T14:57:47.674Z",
+    "updated": "2026-02-08T15:27:31.486Z",
+    "url": "https://www.youtube.com/watch?v=BugtObvHHbw"
+  }
+},
+{
+  "model": "courses.video",
+  "pk": 3,
+  "fields": {
+    "owner": 1,
+    "title": "bastard",
+    "created": "2026-02-08T15:01:25.555Z",
+    "updated": "2026-02-08T15:25:53.991Z",
+    "url": "https://www.youtube.com/watch?v=BugtObvHHbw"
+  }
+},
+{
+  "model": "courses.video",
+  "pk": 5,
+  "fields": {
+    "owner": 1,
+    "title": "bastard",
+    "created": "2026-02-08T15:13:42.325Z",
+    "updated": "2026-02-08T15:25:57.778Z",
+    "url": "https://www.youtube.com/watch?v=BugtObvHHbw"
+  }
+},
+{
+  "model": "courses.video",
+  "pk": 6,
+  "fields": {
+    "owner": 1,
+    "title": "кофеин",
+    "created": "2026-02-08T15:32:56.457Z",
+    "updated": "2026-03-02T13:53:53.083Z",
+    "url": "https://youtu.be/aoag03mSuXQ"
+  }
+},
+{
+  "model": "courses.video",
+  "pk": 7,
+  "fields": {
+    "owner": 1,
+    "title": "линейная алгебра",
+    "created": "2026-03-04T04:54:49.033Z",
+    "updated": "2026-03-04T04:54:49.033Z",
+    "url": "https://www.youtube.com/watch?v=uQhTuRlWMxw&pp=ygUMcmFuZyBtYXRyaXgg"
+  }
+},
+{
+  "model": "courses.video",
+  "pk": 8,
+  "fields": {
+    "owner": 1,
+    "title": "Определитель",
+    "created": "2026-03-04T05:01:10.211Z",
+    "updated": "2026-03-04T05:01:10.211Z",
+    "url": "https://www.youtube.com/watch?v=Ip3X9LOh2dk&pp=ygUPVGhlIGRldGVybWluYW50"
+  }
+},
+{
+  "model": "courses.video",
+  "pk": 10,
+  "fields": {
+    "owner": 1,
+    "title": "представление",
+    "created": "2026-03-04T05:07:19.039Z",
+    "updated": "2026-03-04T05:07:19.039Z",
+    "url": "https://www.youtube.com/watch?v=Kys3IrP2Uhc&pp=ygUi0L_RgNC10LTRgdGC0LDQstC70LXQvdC40LUgZGFqbmdvIA%3D%3D"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 1,
+  "fields": {
+    "action_time": "2026-02-04T21:54:32.937Z",
+    "user": 1,
+    "content_type": 2,
+    "object_id": "1",
+    "object_repr": "Mathematics",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 2,
+  "fields": {
+    "action_time": "2026-02-04T21:54:40.851Z",
+    "user": 1,
+    "content_type": 2,
+    "object_id": "2",
+    "object_repr": "Music",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 3,
+  "fields": {
+    "action_time": "2026-02-04T21:55:14.936Z",
+    "user": 1,
+    "content_type": 2,
+    "object_id": "3",
+    "object_repr": "Physics",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 4,
+  "fields": {
+    "action_time": "2026-02-04T21:55:27.204Z",
+    "user": 1,
+    "content_type": 2,
+    "object_id": "4",
+    "object_repr": "Programming",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 5,
+  "fields": {
+    "action_time": "2026-02-04T22:00:39.143Z",
+    "user": 1,
+    "content_type": 2,
+    "object_id": "1",
+    "object_repr": "Mathematics",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 6,
+  "fields": {
+    "action_time": "2026-02-04T22:00:39.143Z",
+    "user": 1,
+    "content_type": 2,
+    "object_id": "2",
+    "object_repr": "Music",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 7,
+  "fields": {
+    "action_time": "2026-02-04T22:00:39.143Z",
+    "user": 1,
+    "content_type": 2,
+    "object_id": "3",
+    "object_repr": "Physics",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 8,
+  "fields": {
+    "action_time": "2026-02-04T22:00:39.143Z",
+    "user": 1,
+    "content_type": 2,
+    "object_id": "4",
+    "object_repr": "Programming",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 9,
+  "fields": {
+    "action_time": "2026-02-05T18:27:56.743Z",
+    "user": 1,
+    "content_type": 4,
+    "object_id": "1",
+    "object_repr": "Group",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 10,
+  "fields": {
+    "action_time": "2026-02-05T18:29:31.827Z",
+    "user": 1,
+    "content_type": 4,
+    "object_id": "1",
+    "object_repr": "Instructors",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 11,
+  "fields": {
+    "action_time": "2026-02-05T19:18:57.773Z",
+    "user": 1,
+    "content_type": 6,
+    "object_id": "1",
+    "object_repr": "Alpha",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Groups\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 12,
+  "fields": {
+    "action_time": "2026-02-09T15:28:43.910Z",
+    "user": 1,
+    "content_type": 15,
+    "object_id": "1",
+    "object_repr": "redis",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 13,
+  "fields": {
+    "action_time": "2026-02-09T22:05:39.687Z",
+    "user": 1,
+    "content_type": 1,
+    "object_id": "5",
+    "object_repr": "Линейная алгебра",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}, {\"added\": {\"name\": \"module\", \"object\": \"0. \\u0432\\u0435\\u043a\\u0442\\u043e\\u0440\"}}, {\"added\": {\"name\": \"module\", \"object\": \"1. \\u043c\\u0430\\u0442\\u0440\\u0438\\u0446\\u0430\"}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 14,
+  "fields": {
+    "action_time": "2026-02-11T23:26:31.862Z",
+    "user": 1,
+    "content_type": 6,
+    "object_id": "2",
+    "object_repr": "lanistar",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"password\"]}}]"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 1,
+  "fields": {
+    "name": "Can add subject",
+    "content_type": 2,
+    "codename": "add_subject"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 2,
+  "fields": {
+    "name": "Can change subject",
+    "content_type": 2,
+    "codename": "change_subject"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 3,
+  "fields": {
+    "name": "Can delete subject",
+    "content_type": 2,
+    "codename": "delete_subject"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 4,
+  "fields": {
+    "name": "Can view subject",
+    "content_type": 2,
+    "codename": "view_subject"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 5,
+  "fields": {
+    "name": "Can add course",
+    "content_type": 1,
+    "codename": "add_course"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 6,
+  "fields": {
+    "name": "Can change course",
+    "content_type": 1,
+    "codename": "change_course"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 7,
+  "fields": {
+    "name": "Can delete course",
+    "content_type": 1,
+    "codename": "delete_course"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 8,
+  "fields": {
+    "name": "Can view course",
+    "content_type": 1,
+    "codename": "view_course"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 9,
+  "fields": {
+    "name": "Can add log entry",
+    "content_type": 3,
+    "codename": "add_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 10,
+  "fields": {
+    "name": "Can change log entry",
+    "content_type": 3,
+    "codename": "change_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 11,
+  "fields": {
+    "name": "Can delete log entry",
+    "content_type": 3,
+    "codename": "delete_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 12,
+  "fields": {
+    "name": "Can view log entry",
+    "content_type": 3,
+    "codename": "view_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 13,
+  "fields": {
+    "name": "Can add permission",
+    "content_type": 5,
+    "codename": "add_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 14,
+  "fields": {
+    "name": "Can change permission",
+    "content_type": 5,
+    "codename": "change_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 15,
+  "fields": {
+    "name": "Can delete permission",
+    "content_type": 5,
+    "codename": "delete_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 16,
+  "fields": {
+    "name": "Can view permission",
+    "content_type": 5,
+    "codename": "view_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 17,
+  "fields": {
+    "name": "Can add group",
+    "content_type": 4,
+    "codename": "add_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 18,
+  "fields": {
+    "name": "Can change group",
+    "content_type": 4,
+    "codename": "change_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 19,
+  "fields": {
+    "name": "Can delete group",
+    "content_type": 4,
+    "codename": "delete_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 20,
+  "fields": {
+    "name": "Can view group",
+    "content_type": 4,
+    "codename": "view_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 21,
+  "fields": {
+    "name": "Can add user",
+    "content_type": 6,
+    "codename": "add_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 22,
+  "fields": {
+    "name": "Can change user",
+    "content_type": 6,
+    "codename": "change_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 23,
+  "fields": {
+    "name": "Can delete user",
+    "content_type": 6,
+    "codename": "delete_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 24,
+  "fields": {
+    "name": "Can view user",
+    "content_type": 6,
+    "codename": "view_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 25,
+  "fields": {
+    "name": "Can add content type",
+    "content_type": 7,
+    "codename": "add_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 26,
+  "fields": {
+    "name": "Can change content type",
+    "content_type": 7,
+    "codename": "change_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 27,
+  "fields": {
+    "name": "Can delete content type",
+    "content_type": 7,
+    "codename": "delete_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 28,
+  "fields": {
+    "name": "Can view content type",
+    "content_type": 7,
+    "codename": "view_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 29,
+  "fields": {
+    "name": "Can add session",
+    "content_type": 8,
+    "codename": "add_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 30,
+  "fields": {
+    "name": "Can change session",
+    "content_type": 8,
+    "codename": "change_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 31,
+  "fields": {
+    "name": "Can delete session",
+    "content_type": 8,
+    "codename": "delete_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 32,
+  "fields": {
+    "name": "Can view session",
+    "content_type": 8,
+    "codename": "view_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 33,
+  "fields": {
+    "name": "Can add text",
+    "content_type": 13,
+    "codename": "add_text"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 34,
+  "fields": {
+    "name": "Can change text",
+    "content_type": 13,
+    "codename": "change_text"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 35,
+  "fields": {
+    "name": "Can delete text",
+    "content_type": 13,
+    "codename": "delete_text"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 36,
+  "fields": {
+    "name": "Can view text",
+    "content_type": 13,
+    "codename": "view_text"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 37,
+  "fields": {
+    "name": "Can add content",
+    "content_type": 9,
+    "codename": "add_content"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 38,
+  "fields": {
+    "name": "Can change content",
+    "content_type": 9,
+    "codename": "change_content"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 39,
+  "fields": {
+    "name": "Can delete content",
+    "content_type": 9,
+    "codename": "delete_content"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 40,
+  "fields": {
+    "name": "Can view content",
+    "content_type": 9,
+    "codename": "view_content"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 41,
+  "fields": {
+    "name": "Can add video",
+    "content_type": 14,
+    "codename": "add_video"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 42,
+  "fields": {
+    "name": "Can change video",
+    "content_type": 14,
+    "codename": "change_video"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 43,
+  "fields": {
+    "name": "Can delete video",
+    "content_type": 14,
+    "codename": "delete_video"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 44,
+  "fields": {
+    "name": "Can view video",
+    "content_type": 14,
+    "codename": "view_video"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 45,
+  "fields": {
+    "name": "Can add module",
+    "content_type": 12,
+    "codename": "add_module"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 46,
+  "fields": {
+    "name": "Can change module",
+    "content_type": 12,
+    "codename": "change_module"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 47,
+  "fields": {
+    "name": "Can delete module",
+    "content_type": 12,
+    "codename": "delete_module"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 48,
+  "fields": {
+    "name": "Can view module",
+    "content_type": 12,
+    "codename": "view_module"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 49,
+  "fields": {
+    "name": "Can add file",
+    "content_type": 10,
+    "codename": "add_file"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 50,
+  "fields": {
+    "name": "Can change file",
+    "content_type": 10,
+    "codename": "change_file"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 51,
+  "fields": {
+    "name": "Can delete file",
+    "content_type": 10,
+    "codename": "delete_file"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 52,
+  "fields": {
+    "name": "Can view file",
+    "content_type": 10,
+    "codename": "view_file"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 53,
+  "fields": {
+    "name": "Can add image",
+    "content_type": 11,
+    "codename": "add_image"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 54,
+  "fields": {
+    "name": "Can change image",
+    "content_type": 11,
+    "codename": "change_image"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 55,
+  "fields": {
+    "name": "Can delete image",
+    "content_type": 11,
+    "codename": "delete_image"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 56,
+  "fields": {
+    "name": "Can view image",
+    "content_type": 11,
+    "codename": "view_image"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 57,
+  "fields": {
+    "name": "Can add Redis Server",
+    "content_type": 15,
+    "codename": "add_redisserver"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 58,
+  "fields": {
+    "name": "Can change Redis Server",
+    "content_type": 15,
+    "codename": "change_redisserver"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 59,
+  "fields": {
+    "name": "Can delete Redis Server",
+    "content_type": 15,
+    "codename": "delete_redisserver"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 60,
+  "fields": {
+    "name": "Can view Redis Server",
+    "content_type": 15,
+    "codename": "view_redisserver"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 61,
+  "fields": {
+    "name": "Can inspect redis servers",
+    "content_type": 15,
+    "codename": "can_inspect"
+  }
+},
+{
+  "model": "auth.group",
+  "pk": 1,
+  "fields": {
+    "name": "Instructors",
+    "permissions": [
+      9,
+      10,
+      11,
+      12,
+      17,
+      18,
+      19,
+      20,
+      13,
+      14,
+      15,
+      16,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      37,
+      38,
+      39,
+      40,
+      5,
+      6,
+      7,
+      8,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      45,
+      46,
+      47,
+      48,
+      33,
+      34,
+      35,
+      36,
+      41,
+      42,
+      43,
+      44,
+      29,
+      30,
+      31,
+      32
+    ]
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$X1v42rOs7CYFgCIK58cC5c$WnkTi8tPKkvALCqM1i0hS4OrPG7x0f7/qtN4ZeTplvQ=",
+    "last_login": "2026-03-03T14:07:19.138Z",
+    "is_superuser": true,
+    "username": "Alpha",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-02-04T21:48:45Z",
+    "groups": [
+      1
+    ],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 2,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$vrCvUmKVIRDnt8BvG5spJl$kMX6a4DztjvGSN4hbY5gy8wS+7gEzPZSt9eUkckP0YA=",
+    "last_login": "2026-02-11T23:27:30.684Z",
+    "is_superuser": false,
+    "username": "lanistar",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-02-08T14:44:09.800Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 3,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$2XJ3lz6lPcaZ88s4sPMlD0$VGJMoCwc0wf6AopTT6hF5gB92Xo+pcj6XN8MW1kvWeM=",
+    "last_login": "2026-03-02T12:59:50.331Z",
+    "is_superuser": false,
+    "username": "alpha1",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-03-02T12:59:31.935Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 1,
+  "fields": {
+    "app_label": "courses",
+    "model": "course"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 2,
+  "fields": {
+    "app_label": "courses",
+    "model": "subject"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 3,
+  "fields": {
+    "app_label": "admin",
+    "model": "logentry"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 4,
+  "fields": {
+    "app_label": "auth",
+    "model": "group"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 5,
+  "fields": {
+    "app_label": "auth",
+    "model": "permission"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 6,
+  "fields": {
+    "app_label": "auth",
+    "model": "user"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 7,
+  "fields": {
+    "app_label": "contenttypes",
+    "model": "contenttype"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 8,
+  "fields": {
+    "app_label": "sessions",
+    "model": "session"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 9,
+  "fields": {
+    "app_label": "courses",
+    "model": "content"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 10,
+  "fields": {
+    "app_label": "courses",
+    "model": "file"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 11,
+  "fields": {
+    "app_label": "courses",
+    "model": "image"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 12,
+  "fields": {
+    "app_label": "courses",
+    "model": "module"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 13,
+  "fields": {
+    "app_label": "courses",
+    "model": "text"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 14,
+  "fields": {
+    "app_label": "courses",
+    "model": "video"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 15,
+  "fields": {
+    "app_label": "redisboard",
+    "model": "redisserver"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "20emkydvvaklcqtovlr9zutcwzzw9umf",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQRe_C2pDKYAdcuu8ZCMMMUjU0Ke3KeHdD0oVu_3vvv1WI-1bC3mQNM6urMur0u1FMT6kd8CPW-6LTUrd1Jt0VfdCmp4XldTvcv4MSW-l19oSAdhzy4AANwsWcQdBb7zkmxyMmNmTFsrfgxIEjn5hiRiOZQX2-zFc3-w:1vp7W8:FM6G0aLIwvgNWmKoVjG5q9KxKk8X-TbX7bAj-7ZQLwc",
+    "expire_date": "2026-02-22T16:20:12.721Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "615036mmwt7fleyaoln6wa09tczpdvno",
+  "fields": {
+    "session_data": ".eJxVjMsOwiAQRf-FtSEDQR4u3fsNZCgzUjWQlHbV-O9K0oVu7znn7iLitpa4dVrinMVFKHH63RJOT6oD5AfWe5NTq-syJzkUedAuby3T63q4fwcFe_nWAGg1a0yZMidl0SKiZgXsAgAHMiYTKB08OE-sHZAFNEM9a08o3h__vThG:1vxQP9:LwL-qPCfRCwF_-jjelnLFLlQ_7dRe8Tl-LiogJ2aEpE",
+    "expire_date": "2026-03-17T14:07:19.150Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "aehdydf2kxc98ojhe66ecu0jqd4m4ff7",
+  "fields": {
+    "session_data": ".eJxVjMsOwiAURP-FtSE8LlBduvcbyIULUjWQlHZl_Hdp0oVmdnPOzJt53Nbit54WPxO7MM1Ov13A-Ex1B_TAem88trouc-C7wg_a-a1Rel0P9--gYC9jbQIAZit1DMm64BToYLNJYpLT2ZAzMIKEImsFCjINQgKUFjFi0pJ9vtlKN5A:1vx2s1:dzmYNUIDY36oosbnp0fsZrTJQ8Rk5Fr8y5C5EZ2HrIQ",
+    "expire_date": "2026-03-16T12:59:33.249Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "ewfi4s3i9eno0yxn7t5qvp5m3x6yn141",
+  "fields": {
+    "session_data": ".eJxVjMsOwiAQRf-FtSEDQR4u3fsNZCgzUjWQlHbV-O9K0oVu7znn7iLitpa4dVrinMVFKHH63RJOT6oD5AfWe5NTq-syJzkUedAuby3T63q4fwcFe_nWAGg1a0yZMidl0SKiZgXsAgAHMiYTKB08OE-sHZAFNEM9a08o3h__vThG:1vx30H:_c8fRvfGFH4Cqp4ItaxLcZUiDVs-QEAUVhxAmQBSDS0",
+    "expire_date": "2026-03-16T13:08:05.247Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "hque48j6xzsmobkcgvyr3n4a3r2png5y",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQRe_C2pDKYAdcuu8ZCMMMUjU0Ke3KeHdD0oVu_3vvv1WI-1bC3mQNM6urMur0u1FMT6kd8CPW-6LTUrd1Jt0VfdCmp4XldTvcv4MSW-l19oSAdhzy4AANwsWcQdBb7zkmxyMmNmTFsrfgxIEjn5hiRiOZQX2-zFc3-w:1vp61D:b4fdEfm1UuoIQ-RXpQZdLS7zZUS3u9rJEQSYeLNb_J0",
+    "expire_date": "2026-02-22T14:44:11.267Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "in254m0lwgl4i2mi5348ia1i0ocxshro",
+  "fields": {
+    "session_data": ".eJxVjMsOwiAQRf-FtSEDQR4u3fsNZCgzUjWQlHbV-O9K0oVu7znn7iLitpa4dVrinMVFKHH63RJOT6oD5AfWe5NTq-syJzkUedAuby3T63q4fwcFe_nWAGg1a0yZMidl0SKiZgXsAgAHMiYTKB08OE-sHZAFNEM9a08o3h__vThG:1vxQM4:ALVa9AjImrH_dbG1-c6OEs5r3GxL19bVAvpwGeTHKws",
+    "expire_date": "2026-03-17T14:04:08.355Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "inmjx01uwy3z9ui9e2zft6xf126u4mwy",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGlmJ48-Gkj5niNa7XhxAjhQnFeLuyFIKaN_MvLea8djzfNS0zQurqzLq8rtFpGcqDfADy33VtJZ9W6Juij5p1dPK6XU73b-DjDW3ug_iB2fFOSYD2FECYSNDJB_QiunByWiBBRJLAKCR2HeRepaIkdXnCwHOOWs:1vqJcI:LlyqiW9ObUfw3Ay9fut72pzqHNP4qS43jk3RIUPWNEo",
+    "expire_date": "2026-02-25T23:27:30.727Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "kmpp8y9xix652kpd3r1oc8y0drv9yad7",
+  "fields": {
+    "session_data": ".eJxVjMsOwiAURP-FtSE8LlBduvcbyIULUjWQlHZl_Hdp0oVmdnPOzJt53Nbit54WPxO7MM1Ov13A-Ex1B_TAem88trouc-C7wg_a-a1Rel0P9--gYC9jbQIAZit1DMm64BToYLNJYpLT2ZAzMIKEImsFCjINQgKUFjFi0pJ9vtlKN5A:1vx2sI:KVrlNDlE1H3byIguzZ5z0m4C_xB2ZTomeTzSkQB3qDM",
+    "expire_date": "2026-03-16T12:59:50.345Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "su5zn97jnreavt40z7ralsiiadhn28al",
+  "fields": {
+    "session_data": ".eJxVjMsOwiAQRf-FtSEDQR4u3fsNZCgzUjWQlHbV-O9K0oVu7znn7iLitpa4dVrinMVFKHH63RJOT6oD5AfWe5NTq-syJzkUedAuby3T63q4fwcFe_nWAGg1a0yZMidl0SKiZgXsAgAHMiYTKB08OE-sHZAFNEM9a08o3h__vThG:1vqJbL:WdlnjmrYc5WG6sB6he7R5wjXRRWZ5BCBosC8CQgaH3o",
+    "expire_date": "2026-02-25T23:26:31.907Z"
+  }
+}
+]

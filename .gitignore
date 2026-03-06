@@ -1,0 +1,24 @@
+.env
+data/
+*.pyc
+
+# Сокет-файлы
+*.sock
+*.socket
+
+# Файлы VS Code
+.vscode/
+
+*.crt
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+
+media/
+static/

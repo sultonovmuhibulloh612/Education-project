@@ -1,0 +1,67 @@
+# входной поток для uWSGI
+upstream uwsgi_app {
+    server unix:/code/educa/uwsgi_app.sock;
+}
+
+# входной поток для Daphne
+upstream daphne {
+    server unix:/code/educa/daphne.sock;
+}
+
+server {
+    listen 80;
+    server_name www.educaproject.com educaproject.com;
+    return 301 https://$host$request_uri;
+}
+
+server {
+    listen 443 ssl;
+    ssl_certificate /code/educa/ssl/educa.crt;
+    ssl_certificate_key /code/educa/ssl/educa.key;
+    server_name www.educaproject.com educaproject.com;
+
+    # Усиление SSL
+    ssl_protocols TLSv1.2 TLSv1.3;
+    ssl_ciphers HIGH:!aNULL:!MD5;
+    ssl_prefer_server_ciphers on;
+
+    # Заголовки безопасности
+    add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
+    add_header X-Content-Type-Options nosniff;
+    add_header X-Frame-Options DENY;
+    add_header X-XSS-Protection "1; mode=block";
+
+    error_log stderr warn;
+    access_log /dev/stdout main;
+
+    # Ограничение размера загружаемых файлов
+    client_max_body_size 10M;
+
+    location / {
+        include /etc/nginx/uwsgi_params;
+        uwsgi_pass uwsgi_app;
+    }
+
+    location /ws/ {
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_redirect off;
+        proxy_pass http://daphne;
+    }
+
+    location /static/ {
+        alias /code/educa/static/;
+        expires 30d;
+        add_header Cache-Control "public, no-transform";
+    }
+
+    location /media/ {
+        alias /code/educa/media/;
+        expires 30d;
+        add_header Cache-Control "public, no-transform";
+    }
+}
